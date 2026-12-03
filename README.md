@@ -1,6 +1,6 @@
 # Global Cybersecurity Threats Analysis (2015–2024)
 
-MADSC102 – Unlocking the Power of Big Data | Final Exam | EU Business School
+MADSC102 – Unlocking the Power of Big Data | EU Business School
 
 ## Project Goal
 
@@ -63,7 +63,7 @@ The model cannot predict financial loss from these features. This matches the sm
 
 ## Dashboard
 
-![Dashboard overview](dashboard/dashboard_overview.pdf)
+Refer to : dashboard_overview.pdf
 
 Link (author permission required) : https://dbc-9cdd0685-a79e.cloud.databricks.com/dashboardsv3/01f1ef1ee3f61b549d88c80c1996a091/published?o=7474658682364577
 
