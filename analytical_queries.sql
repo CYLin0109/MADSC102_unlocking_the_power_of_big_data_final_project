@@ -36,10 +36,10 @@ GROUP BY target_industry
 ORDER BY incidents DESC;
 
 #q4
-SELECT target_industry,
+SELECT defense_mechanism,
        COUNT(*) AS incidents,
        ROUND(AVG(resolution_hours), 1) AS avg_resolution_hours,
-       SUM(affected_users) AS total_affected_users
+       ROUND(AVG(financial_loss_musd), 2) AS avg_loss_musd
 FROM main.cyber.incidents
-GROUP BY target_industry
-ORDER BY incidents DESC;
+GROUP BY defense_mechanism
+ORDER BY avg_resolution_hours ASC;
